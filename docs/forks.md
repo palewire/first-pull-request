@@ -9,6 +9,3 @@ You are now looking at your fork of the original moneyinpolitics.wtf repository.
 ![Fork](_static/img/fork.png)
 
 The next step is to propose that your edits be included in the source repository, a process that GitHub calls a pull request.
-
-
- 
