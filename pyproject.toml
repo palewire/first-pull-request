@@ -7,7 +7,7 @@ name = "first-pull-request"
 version = "1.0.0"
 description = "How to propose changes to open-source software using GitHub pull requests"
 readme = "README.md"
-requires-python = "==3.13.*"
+requires-python = ">=3.12"
 license = "GPL-3.0-or-later"
 dependencies = [
     "sphinx",
@@ -17,8 +17,15 @@ dependencies = [
 ]
 classifiers = [
     "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.12",
     "Programming Language :: Python :: 3.13",
 ]
 
 [tool.setuptools]
 packages = []
+
+[dependency-groups]
+dev = [
+    "pre-commit",
+    "ruff",
+]
