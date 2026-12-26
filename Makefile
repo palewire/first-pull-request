@@ -84,3 +84,16 @@ help: ## Show this help. Example: make help
 # Mark all the commands that don't have a target
 .PHONY: all \
         help
+
+install:
+	uv sync --all-groups
+
+lint:
+	uv run pre-commit run --all-files
+
+build:
+	uv run sphinx-build -W --keep-going -b html docs docs/_build
+
+check: lint build
+
+.PHONY: install lint build check
